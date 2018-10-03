@@ -9,8 +9,8 @@ Welcome to the Amazon_Photo_Scraper wiki!
 ##### Use:
 ```
 include_once "Amazon_Image_Scraper.php";
-$scrap = new Amazon_Image_Scraper();
-$scrap->get_image($asin, $storage_dir);
+$scrape = new Amazon_Image_Scraper();
+$scrape->get_image($asin, $storage_dir);
 ```
  or 
  
@@ -19,11 +19,11 @@ $scrap->get_image($asin, $storage_dir);
 include_once "Amazon_Image_Scraper.php"; 
  
 $asins =array('B06ZY1ZBC1','B00K53X464','B06XPLVMLM','B00JQGLNYQ','B00N2ZLNGU');
-$scrap = new Amazon_Image_Scraper();
+$scrape = new Amazon_Image_Scraper();
 
 foreach($asins as $asin)
 {
-  $scrap->get_image($asin, $storage_dir);
+  $scrape->get_image($asin, $storage_dir);
 } 
  ```
 
