@@ -8,22 +8,22 @@ Welcome to the Amazon_Photo_Scraper wiki!
 
 ##### Use:
 ```
-include_once "Amazon_Image_Scraper.php";
-$scrape = new Amazon_Image_Scraper();
-$scrape->get_image($asin, $storage_dir);
+include_once "AmazonImageScraper.php";
+$scrape = new AmazonImageScraper();
+$scrape->getImage($asin, $storage_dir);
 ```
  or 
  
  ```
  
-include_once "Amazon_Image_Scraper.php"; 
- 
+include_once "AmazonImageScraper.php"; 
+$scrape = new AmazonImageScraper();
 $asins =array('B06ZY1ZBC1','B00K53X464','B06XPLVMLM','B00JQGLNYQ','B00N2ZLNGU');
-$scrape = new Amazon_Image_Scraper();
+$storageDir = '/folder/path/here';
 
 foreach($asins as $asin)
 {
-  $scrape->get_image($asin, $storage_dir);
+  $scrape->getImage($asin, $storageDir);
 } 
  ```
 
